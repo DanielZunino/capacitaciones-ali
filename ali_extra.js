@@ -90,14 +90,14 @@
     // plan personal: primero lo crítico de cada sección
     try {
       PLAN_CFG.ordenSec = secs.map(s => s.id);
-      PLAN_CFG.critico = { taller: ['ta_atrapamiento', 'ta_esmeril', 'ta_izaje', 'ta_horquilla', 'ta_bloqueo', 'ta_altura', 'ta_herramientas', 'ta_faenas'],
-        maquinas: ['mq_torno', 'mq_guillotina_plegadora', 'mq_taladro_sierra', 'mq_fresa', 'mq_mesa_corte'],
-        soldadura: ['so_humos', 'so_arco', 'so_cilindros', 'so_caliente', 'so_oxicorte', 'so_mig_tig'], granallado: ['gr_granallado', 'gr_pintura'],
+      PLAN_CFG.critico = { taller: ['ta_atrapamiento', 'ta_izaje', 'ta_horquilla', 'ta_esmeril', 'ta_bloqueo', 'ta_altura', 'ta_faenas', 'ta_herramientas'],   // orden de la Matriz IPER 17-12-2026
+        maquinas: ['mq_torno', 'mq_guillotina_plegadora', 'mq_mesa_corte', 'mq_taladro_sierra', 'mq_fresa'],
+        soldadura: ['so_humos', 'so_caliente', 'so_cilindros', 'so_arco', 'so_oxicorte', 'so_mig_tig'], granallado: ['gr_pintura', 'gr_granallado'],
         mantencion: ['mt_mantencion', 'mt_horquilla'], oficina: ['of_taller', 'of_pvd', 'of_bodega'] };
-      PLAN_CFG.base = ['peligros', 'epp', 'accidente', 'orden', 'caidas', 'cargas', 'incendios', 'emergencias', 'senaletica', 'ruido', 'quimicos', 'electrico', 'trayecto', 'celular', 'karin', 'psicosocial', 'tmert', 'uv', 'calor'];
+      PLAN_CFG.base = ['peligros', 'epp', 'emergencias', 'cargas', 'caidas', 'electrico', 'ruido', 'quimicos', 'accidente', 'senaletica', 'trayecto', 'tmert', 'psicosocial', 'karin', 'celular', 'orden', 'incendios', 'uv', 'calor'];
       PLAN_TEMPORADA.calor = [10, 11, 0, 1]; PLAN_TEMPORADA.uv = [8, 9, 10, 11, 0, 1];
       delete PLAN_TEMPORADA.transito; delete PLAN_TEMPORADA.hanta;
-      INICIO_PROGRAMA = '16-11-2026';
+      INICIO_PROGRAMA = '17-12-2026';
     } catch (er) {}
     // inducción: riesgos del puesto y reglamento interno de su empresa
     try {
